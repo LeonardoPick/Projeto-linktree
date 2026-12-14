@@ -1,41 +1,44 @@
-<h1 align="center"> Linktree </h1>
+# DevLinks — Agregador de Links Pessoal
 
-<p align="center">
-Evento exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB.
-</p>
+Página pessoal responsiva para centralização de links de portfólio, projetos e redes sociais, com suporte a alternância dinâmica entre tema escuro e tema claro.
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  
-</p>
+## Captura de Tela
 
-<p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
-</p>
+![Interface do DevLinks em tema escuro](docs/preview.png)
 
-<br>
+## Funcionalidades
 
-<p align="center">
-  <img alt="Projeto linktree" src=".github/preview.jpeg" width="100%">
-</p>
+- **Perfil Personalizado**: Exibição de avatar e identificação do usuário (`@LeonardoPick`).
+- **Alternância de Tema (Claro / Escuro)**: Interruptor interativo que alterna a classe `light` no elemento raiz (`<html>`), atualizando o plano de fundo, cores e imagem de avatar.
+- **Lista de Links e Redes Sociais**: Botões de acesso rápido e ícones sociais integrados via biblioteca Ionicons.
 
-## 🚀 Tecnologias
+## Estrutura de Arquivos
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+| Caminho | Descrição |
+| :--- | :--- |
+| `index.html` | Estrutura da página com área de perfil, interruptor de tema, lista de links, ícones sociais e rodapé. |
+| `style.css` | Regras de estilização para modo escuro e modo claro usando variáveis CSS e media queries para desktop e mobile. |
+| `script.js` | Função `toggleMode()` que alterna a classe `light` e troca dinamicamente a imagem do avatar. |
+| `assets/` | Avatares (`avatar.png`, `avatar-light.png`), planos de fundo para desktop/mobile e ícones do seletor de tema (`Sun.svg`, `MoonStars.svg`). |
+| `.vscode/` | Configurações de editor (`settings.json`) e recomendações de extensões (`extentions.json`). |
 
-- HTML e CSS
-- JavaScript
-- Git e Github
+## Tecnologias Utilizadas
 
-## 💻 Projeto
+- HTML5
+- CSS3 (variáveis CSS e Media Queries)
+- JavaScript (Vanilla JS)
+- Ionicons
 
-Um lugar para acessar todos meus links
+## Como Executar
 
+1. Clone o repositório:
 
+```bash
+git clone https://github.com/LeonardoPick/Projeto-linktree.git
+```
 
+2. Abra o arquivo `index.html` no navegador ou execute um servidor local:
 
-
----
-
-Feito com no curso da Rocketseat
+```bash
+python -m http.server 8080
+```
